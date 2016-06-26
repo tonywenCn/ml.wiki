@@ -12,12 +12,12 @@ Andrew NG:
 Yan Lecun:
 * https://en.wikipedia.org/wiki/Yann_LeCun
 
-上面是Deep Learning 4巨头。
+上面是Deep Learning 4巨头。Quora 上关于四大巨头的评价：
+* https://www.quora.com/What-are-the-most-important-achievements-of-each-of-Geoff-Hinton-Yann-Lecun-Yoshua-Bengio-and-Andrew-Ng-in-the-field-of-deep-learning
 
 Ian Goodfellow：
 * Quora page： https://www.quora.com/profile/Ian-Goodfellow
 
-Quora 上关于四大巨头的评价：
-* https://www.quora.com/What-are-the-most-important-achievements-of-each-of-Geoff-Hinton-Yann-Lecun-Yoshua-Bengio-and-Andrew-Ng-in-the-field-of-deep-learning
+
 
 
