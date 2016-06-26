@@ -7,10 +7,10 @@ Yoshua Bengio：
 * wikipedia: https://en.wikipedia.org/wiki/Yoshua_Bengio
 
 Andrew NG:
-* https://en.wikipedia.org/wiki/Andrew_Ng
+* wikipedia: https://en.wikipedia.org/wiki/Andrew_Ng
 
 Yan Lecun:
-* https://en.wikipedia.org/wiki/Yann_LeCun
+* wikipedia: https://en.wikipedia.org/wiki/Yann_LeCun
 
 上面是Deep Learning 4巨头。Quora 上关于四大巨头的评价：
 * https://www.quora.com/What-are-the-most-important-achievements-of-each-of-Geoff-Hinton-Yann-Lecun-Yoshua-Bengio-and-Andrew-Ng-in-the-field-of-deep-learning
