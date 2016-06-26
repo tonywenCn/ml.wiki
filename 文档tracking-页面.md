@@ -7,5 +7,5 @@
 * Numeric Optimization: 
   * 
 * Machine learning tools:
-  * scikit-learning go through
-  * parameter server code go through
+  * scikit
+  * parameter server
